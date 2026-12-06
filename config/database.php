@@ -1,9 +1,9 @@
 <?php
 
 $host = "localhost";
-$dbname = "qless_db";
-$username = "root";
-$password = "";
+$dbname = "olunbbiq_qless";
+$username = "olunbbiq_qless";
+$password = "QRrFAvukqZ7Gzwgv2aV7";
 
 try {
     $pdo = new PDO(
