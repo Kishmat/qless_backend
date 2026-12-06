@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "884c5428-5e1c-4b28-9137-ca9548bb8be0",
+      "name": "Scratch",
+      "requests": [
+        {
+          "id": "701f1a5e-c15f-47dd-af9a-0e4349bedfe5",
+          "name": "Untitled request",
+          "method": "GET",
+          "url": "http://localhost/qless_api/api/auth.php?action=register",
+          "query": [],
+          "headers": [],
+          "body": {
+            "mode": "json",
+            "raw": "{\n    \"name\": \"John Smith\",\n    \"email\": \"john@example.com\",\n    \"phone\": \"9800000000\",\n    \"password\": \"password123\"\n}",
+            "rawContentType": "text/plain",
+            "form": [],
+            "multipart": []
+          },
+          "auth": {
+            "type": "none",
+            "bearer": "",
+            "basicUser": "",
+            "basicPass": "",
+            "apiKeyName": "",
+            "apiKeyValue": "",
+            "apiKeyIn": "header"
+          },
+          "assertions": [],
+          "insecureSkipVerify": false
+        }
+      ],
+      "folders": []
+    }
+  ]
+}

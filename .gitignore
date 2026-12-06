@@ -1,0 +1,17 @@
+
+# Private Firebase credentials
+/private/firebase-service-account.json
+/private/firebase-token-cache.json
+
+# Environment and configuration secrets
+.env
+.env.*
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
